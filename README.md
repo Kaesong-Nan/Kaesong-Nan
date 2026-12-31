@@ -24,19 +24,33 @@
 | ⚒ 锻造台 | ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | 多模块构建 · 版本管理 |
 | ✨ 专精 | **RPG 玩法系统** | 属性 · 装备 · 任务 · 技能特效 |
 
+## 🗺 技能树
+
+<div align="center">
+  <img src="assets/skilltree.svg" alt="Kaesong-Nan 技能树：服务端架构 / RPG 玩法 / 视觉表现" width="100%" />
+</div>
+
+## 📊 角色面板
+
+<div align="center">
+  <img src="assets/panel.svg" alt="Kaesong-Nan 角色面板：能力雷达与 GitHub 数据" width="100%" />
+</div>
+
+<p align="center"><sub>面板由手写 SVG 绘制，数据来自 GitHub 公开资料，不依赖第三方统计服务。</sub></p>
+
+## 🏅 成就解锁
+
+- [x] **拒绝模板** —— 横幅、技能树、角色面板全部手写 SVG，微动效也自己写。
+- [x] **中二落地** —— 把「异世界」的设定写成能编译、能运行的玩法系统。
+- [x] **一人成军** —— 服务端判定到客户端渲染，全链路自己造。
+- [ ] **下一次大版本** —— 正在读条中……
+
 ## 📜 旅人档案
 
 - 🧙 **Nan（Kaesong-Nan）** —— 2018 年加入 GitHub，一直在写 Minecraft 插件。
 - 🧩 **在构筑的世界** —— 以 Aetheris × Gestalt 为骨架的异世界服务端宇宙：属性、装备、任务、动作与特效。
 - 🎮 **游戏日常** —— LOL 手游、Steam（[city_okami](https://steamcommunity.com/id/city_okami)）、Nintendo Switch。
 - 💬 **信条** —— 好看的技能特效是 RPG 的灵魂，顺手的手感是战斗的尊严。
-
-## 📊 角色面板
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Kaesong-Nan&show_icons=true&bg_color=1A0F0C&title_color=E8C37A&icon_color=E8C37A&text_color=F5E6C8&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kaesong-Nan&layout=compact&bg_color=1A0F0C&title_color=E8C37A&text_color=F5E6C8&hide_border=true" alt="Top Languages" />
-</p>
 
 ## ✉ 传讯水晶
 
