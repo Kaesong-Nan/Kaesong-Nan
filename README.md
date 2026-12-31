@@ -24,16 +24,6 @@
 | ⚒ 锻造台 | ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | 多模块构建 · 版本管理 |
 | ✨ 专精 | **RPG 玩法系统** | 属性 · 装备 · 任务 · 技能特效 |
 
-## 🏆 战利品 · 开源作品
-
-| 作品 | 说明 | 语言 |
-| :--- | :--- | :---: |
-| [QuestEngine](https://github.com/Kaesong-Nan/QuestEngine) | Minecraft 面向异世界的任务引擎系统 | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) |
-| [SkyBlockEarth](https://github.com/Kaesong-Nan/SkyBlockEarth) | Minecraft 1.8 – 1.13 的空岛玩法插件 · [SpigotMC 资源页](https://www.spigotmc.org/resources/skyblockearth-1-8-x-1-13-x.63707/) | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| [PF-CoreLib](https://github.com/Kaesong-Nan/PF-CoreLib) | PFCraft 服务端核心库 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| [RplPlaceholderAPI](https://github.com/Kaesong-Nan/RplPlaceholderAPI) | RPG Player Leveling 的 PlaceholderAPI 变量扩展 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-| [AccrueAward](https://github.com/Kaesong-Nan/AccrueAward) | 玩家累计充值奖励插件 | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) |
-
 ## 📜 旅人档案
 
 - 🧙 **Nan（Kaesong-Nan）** —— 2018 年加入 GitHub，一直在写 Minecraft 插件。
