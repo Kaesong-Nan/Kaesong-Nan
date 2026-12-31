@@ -10,6 +10,18 @@
 > 面向 Paper / Spigot 1.21.11 的五维属性与装备系统，拆分为 `aetheris-api` / `aetheris-plugin` / `aetheris-item-core` / `aetheris-integrations` 四个模块。  
 > 🔒 状态：私有开发中
 
+> **Octant · 核心框架库**  
+> 异世界服务端宇宙的核心框架库，收拢可复用的底层能力与公共模块，为其他项目提供统一底座。  
+> 🔒 状态：私有开发中
+
+> **Veyra · 本源之契**  
+> 围绕「本源之契」展开的玩法方案，正在完善规则、流程与系统细节。  
+> 🚧 状态：方案完善中
+
+> **Scoria · 异火**  
+> 「异火」体系的细化设计文档，聚焦异火机制、表现与落地细节的打磨。  
+> 🚧 状态：设计文档细化中
+
 > **Gestalt · 御形众影**  
 > 服务端权威 + 客户端渲染的技能动作与特效框架：一套 46 骨骨架同时驱动技能、时装与特效。  
 > 🔒 状态：私有开发中
@@ -22,12 +34,12 @@
 | 🏹 副手 | ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) | 协程 · DSL · 数据驱动 |
 | 🛡 护甲 | ![Spigot / Paper](https://img.shields.io/badge/Spigot%20%2F%20Paper-1B1B1B?style=flat-square&logo=minecraft&logoColor=white) | 1.21.11+ · 服务端 API |
 | ⚒ 锻造台 | ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) | 多模块构建 · 版本管理 |
-| ✨ 专精 | **RPG 玩法系统** | 属性 · 装备 · 任务 · 技能特效 |
+| ✨ 专精 | **RPG 玩法系统** | 属性 · 装备 · 契约 · 异火 · 技能特效 |
 
 ## 🗺 技能树
 
 <div align="center">
-  <img src="assets/skilltree.svg" alt="Kaesong-Nan 技能树：服务端架构 / RPG 玩法 / 视觉表现" width="100%" />
+  <img src="assets/skilltree.svg" alt="Kaesong-Nan 技能树：Octant / Aetheris / Veyra / Gestalt / Scoria" width="100%" />
 </div>
 
 ## 📊 角色面板
@@ -42,13 +54,13 @@
 
 - [x] **拒绝模板** —— 横幅、技能树、角色面板全部手写 SVG，微动效也自己写。
 - [x] **中二落地** —— 把「异世界」的设定写成能编译、能运行的玩法系统。
-- [x] **一人成军** —— 服务端判定到客户端渲染，全链路自己造。
+- [x] **一人成军** —— 从核心框架、服务端判定到客户端渲染，全链路自己造。
 - [ ] **下一次大版本** —— 正在读条中……
 
 ## 📜 旅人档案
 
 - 🧙 **Nan（Kaesong-Nan）** —— 2018 年加入 GitHub，一直在写 Minecraft 插件。
-- 🧩 **在构筑的世界** —— 以 Aetheris × Gestalt 为骨架的异世界服务端宇宙：属性、装备、任务、动作与特效。
+- 🧩 **在构筑的世界** —— 以 Octant 核心框架库为底座，推进 Aetheris（五维属性）、Veyra（本源之契）、Scoria（异火）与 Gestalt（御形众影）的异世界服务端宇宙。
 - 🎮 **游戏日常** —— LOL 手游、Steam（[city_okami](https://steamcommunity.com/id/city_okami)）、Nintendo Switch。
 - 💬 **信条** —— 好看的技能特效是 RPG 的灵魂，顺手的手感是战斗的尊严。
 
