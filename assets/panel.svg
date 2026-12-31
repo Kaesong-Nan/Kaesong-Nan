@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="Kaesong-Nan 角色面板：能力雷达与 GitHub 数据">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150c0a"/>
+      <stop offset="0.55" stop-color="#24110e"/>
+      <stop offset="1" stop-color="#130b09"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="0.2" cy="0.5" r="0.6">
+      <stop offset="0" stop-color="#f2a65e" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f2a65e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0c2"/>
+      <stop offset="0.45" stop-color="#edc77f"/>
+      <stop offset="1" stop-color="#b9823b"/>
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6d590" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#b8422e" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 底板 -->
+  <rect width="1200" height="380" rx="24" fill="url(#bg2)"/>
+  <rect width="1200" height="380" rx="24" fill="url(#glow2)"/>
+  <rect x="10" y="10" width="1180" height="360" rx="18" fill="none" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
+
+  <!-- 噪点星屑 -->
+  <g fill="#f6dc9e">
+    <circle cx="58" cy="46" r="1.6" opacity="0.5"/>
+    <circle cx="432" cy="70" r="1.3" opacity="0.35"/>
+    <circle cx="470" cy="320" r="1.5" opacity="0.3"/>
+    <circle cx="1150" cy="60" r="1.5" opacity="0.4"/>
+    <circle cx="1160" cy="336" r="1.3" opacity="0.35"/>
+    <circle cx="880" cy="348" r="1.2" opacity="0.3"/>
+  </g>
+
+  <!-- 雷达图 -->
+  <g>
+    <!-- 网格 -->
+    <polygon points="255,88 343.3,139 343.3,241 255,292 166.7,241 166.7,139" fill="none" stroke="#e8c37a" stroke-opacity="0.34" stroke-width="1.2"/>
+    <polygon points="255,113.5 321.25,151.75 321.25,228.25 255,266.5 188.75,228.25 188.75,151.75" fill="none" stroke="#e8c37a" stroke-opacity="0.2" stroke-width="1"/>
+    <polygon points="255,139 299.17,164.5 299.17,215.5 255,241 210.83,215.5 210.83,164.5" fill="none" stroke="#e8c37a" stroke-opacity="0.16" stroke-width="1"/>
+    <polygon points="255,164.5 277.08,177.25 277.08,202.75 255,215.5 232.92,202.75 232.92,177.25" fill="none" stroke="#e8c37a" stroke-opacity="0.14" stroke-width="1"/>
+    <!-- 轴线 -->
+    <path d="M255 190 L255 88 M255 190 L343.3 139 M255 190 L343.3 241 M255 190 L255 292 M255 190 L166.7 241 M255 190 L166.7 139" stroke="#e8c37a" stroke-opacity="0.22" stroke-width="1"/>
+    <!-- 数据多边形 -->
+    <polygon points="255,92.08 336.27,143.08 332.73,234.88 255,281.8 184.33,230.8 179.04,146.14" fill="url(#radarFill)" fill-opacity="0.42" stroke="#f3d08a" stroke-width="2.2" stroke-linejoin="round"/>
+    <circle cx="255" cy="92.08" r="3.6" fill="#fff0c2" stroke="#b8422e" stroke-width="1"/>
+    <circle cx="336.27" cy="143.08" r="3.6" fill="#fff0c2" stroke="#b8422e" stroke-width="1"/>
+    <circle cx="332.73" cy="234.88" r="3.6" fill="#fff0c2" stroke="#b8422e" stroke-width="1"/>
+    <circle cx="255" cy="281.8" r="3.6" fill="#fff0c2" stroke="#b8422e" stroke-width="1"/>
+    <circle cx="184.33" cy="230.8" r="3.6" fill="#fff0c2" stroke="#b8422e" stroke-width="1"/>
+    <circle cx="179.04" cy="146.14" r="3.6" fill="#fff0c2" stroke="#b8422e" stroke-width="1"/>
+    <!-- 轴标签 -->
+    <g font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="16" fill="#e9c98f">
+      <text x="255" y="58" text-anchor="middle">服务端架构</text>
+      <text x="354" y="140" text-anchor="start">RPG 玩法</text>
+      <text x="354" y="250" text-anchor="start">技能动作</text>
+      <text x="255" y="328" text-anchor="middle">特效表现</text>
+      <text x="156" y="250" text-anchor="end">客户端渲染</text>
+      <text x="156" y="140" text-anchor="end">工程化</text>
+    </g>
+  </g>
+
+  <!-- 分隔线 -->
+  <line x1="466" y1="50" x2="466" y2="330" stroke="#e8c37a" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="3 6"/>
+
+  <!-- 右侧信息 -->
+  <text x="500" y="72" font-family="'Courier New', Consolas, monospace" font-size="13" letter-spacing="4" fill="#c99a5b" opacity="0.95">✦ CHARACTER PANEL · 2027.01 ✦</text>
+  <text x="498" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700" letter-spacing="1" fill="url(#gold2)">Kaesong-Nan</text>
+  <text x="500" y="160" font-family="'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', STSong, SimSun, serif" font-size="20" fill="#e6cfa5">异世界工匠 · Minecraft 服务端插件开发者</text>
+
+  <!-- 等级牌 -->
+  <rect x="1064" y="88" width="92" height="30" rx="15" fill="#2a120e" stroke="#e8c37a" stroke-opacity="0.45" stroke-width="1.2"/>
+  <text x="1110" y="108" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" letter-spacing="1" fill="#f0d08f">LV.8</text>
+
+  <!-- 四个数据格 -->
+  <g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle">
+    <g>
+      <rect x="500" y="190" width="156" height="94" rx="14" fill="#1c0e0b" fill-opacity="0.85" stroke="#e8c37a" stroke-opacity="0.24" stroke-width="1.2"/>
+      <text x="578" y="242" font-size="36" font-weight="700" fill="url(#gold2)">10</text>
+      <text x="578" y="268" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1" fill="#d9b48a">粉丝</text>
+    </g>
+    <g>
+      <rect x="668" y="190" width="156" height="94" rx="14" fill="#1c0e0b" fill-opacity="0.85" stroke="#e8c37a" stroke-opacity="0.24" stroke-width="1.2"/>
+      <text x="746" y="242" font-size="36" font-weight="700" fill="url(#gold2)">14</text>
+      <text x="746" y="268" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1" fill="#d9b48a">关注</text>
+    </g>
+    <g>
+      <rect x="836" y="190" width="156" height="94" rx="14" fill="#1c0e0b" fill-opacity="0.85" stroke="#e8c37a" stroke-opacity="0.24" stroke-width="1.2"/>
+      <text x="914" y="242" font-size="36" font-weight="700" fill="url(#gold2)">121</text>
+      <text x="914" y="268" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1" fill="#d9b48a">公开仓库</text>
+    </g>
+    <g>
+      <rect x="1004" y="190" width="156" height="94" rx="14" fill="#1c0e0b" fill-opacity="0.85" stroke="#e8c37a" stroke-opacity="0.24" stroke-width="1.2"/>
+      <text x="1082" y="242" font-size="34" font-weight="700" fill="url(#gold2)">2018</text>
+      <text x="1082" y="268" font-family="'Noto Sans SC', 'Microsoft YaHei', sans-serif" font-size="14" letter-spacing="1" fill="#d9b48a">加入 GitHub</text>
+    </g>
+  </g>
+
+  <!-- 底部信条 -->
+  <text x="500" y="330" font-family="'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', STSong, SimSun, serif" font-size="19" fill="#efcf9a" opacity="0.9">「 好看的技能特效，是 RPG 的灵魂。 」</text>
+</svg>
