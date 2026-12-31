@@ -48,41 +48,41 @@
 
   <!-- 连线（底） -->
   <g fill="none" stroke="#e8c37a" stroke-width="1.5" stroke-linecap="round">
-    <path d="M600 250 C600 228 235 232 235 208" opacity="0.3"/>
-    <path d="M600 250 L600 208" opacity="0.3"/>
-    <path d="M600 250 C600 228 981 232 981 208" opacity="0.3"/>
-    <path d="M235 164 C235 136 140 140 140 108" opacity="0.28"/>
-    <path d="M235 164 C235 136 330 140 330 108" opacity="0.28"/>
-    <path d="M600 164 C600 136 505 140 505 108" opacity="0.28"/>
-    <path d="M600 164 C600 136 695 140 695 108" opacity="0.28"/>
-    <path d="M981 164 C981 136 890 140 890 108" opacity="0.28"/>
-    <path d="M981 164 C981 136 1072 140 1072 108" opacity="0.28"/>
+    <path d="M600 250 C600 228 219 232 219 208" opacity="0.3"/>
+    <path d="M600 250 L601 208" opacity="0.3"/>
+    <path d="M600 250 C600 228 984 232 984 208" opacity="0.3"/>
+    <path d="M219 164 C219 136 122 140 122 108" opacity="0.28"/>
+    <path d="M219 164 C219 136 316 140 316 108" opacity="0.28"/>
+    <path d="M601 164 C601 136 506 140 506 108" opacity="0.28"/>
+    <path d="M601 164 C601 136 696 140 696 108" opacity="0.28"/>
+    <path d="M984 164 C984 136 888 140 888 108" opacity="0.28"/>
+    <path d="M984 164 C984 136 1080 140 1080 108" opacity="0.28"/>
   </g>
 
   <!-- 连线（灵气流动） -->
   <g fill="none" stroke="#f6d590" stroke-width="2" stroke-linecap="round" opacity="0.9">
-    <path class="flow f1" d="M600 250 C600 228 235 232 235 208"/>
-    <path class="flow f2" d="M600 250 L600 208"/>
-    <path class="flow f1" d="M600 250 C600 228 981 232 981 208"/>
-    <path class="flow f3" d="M235 164 C235 136 140 140 140 108"/>
-    <path class="flow f4" d="M235 164 C235 136 330 140 330 108"/>
-    <path class="flow f2" d="M600 164 C600 136 505 140 505 108"/>
-    <path class="flow f3" d="M600 164 C600 136 695 140 695 108"/>
-    <path class="flow f4" d="M981 164 C981 136 890 140 890 108"/>
-    <path class="flow f1" d="M981 164 C981 136 1072 140 1072 108"/>
+    <path class="flow f1" d="M600 250 C600 228 219 232 219 208"/>
+    <path class="flow f2" d="M600 250 L601 208"/>
+    <path class="flow f1" d="M600 250 C600 228 984 232 984 208"/>
+    <path class="flow f3" d="M219 164 C219 136 122 140 122 108"/>
+    <path class="flow f4" d="M219 164 C219 136 316 140 316 108"/>
+    <path class="flow f2" d="M601 164 C601 136 506 140 506 108"/>
+    <path class="flow f3" d="M601 164 C601 136 696 140 696 108"/>
+    <path class="flow f4" d="M984 164 C984 136 888 140 888 108"/>
+    <path class="flow f1" d="M984 164 C984 136 1080 140 1080 108"/>
   </g>
 
   <!-- 端点 -->
   <g fill="#f6dc9e">
-    <circle class="node" cx="235" cy="208" r="3"/>
-    <circle class="node n2" cx="600" cy="208" r="3"/>
-    <circle class="node n3" cx="981" cy="208" r="3"/>
-    <circle cx="140" cy="108" r="2.4" fill-opacity="0.8"/>
-    <circle cx="330" cy="108" r="2.4" fill-opacity="0.8"/>
-    <circle cx="505" cy="108" r="2.4" fill-opacity="0.8"/>
-    <circle cx="695" cy="108" r="2.4" fill-opacity="0.8"/>
-    <circle cx="890" cy="108" r="2.4" fill-opacity="0.8"/>
-    <circle cx="1072" cy="108" r="2.4" fill-opacity="0.8"/>
+    <circle class="node" cx="219" cy="208" r="3"/>
+    <circle class="node n2" cx="601" cy="208" r="3"/>
+    <circle class="node n3" cx="984" cy="208" r="3"/>
+    <circle cx="122" cy="108" r="2.4" fill-opacity="0.8"/>
+    <circle cx="316" cy="108" r="2.4" fill-opacity="0.8"/>
+    <circle cx="506" cy="108" r="2.4" fill-opacity="0.8"/>
+    <circle cx="696" cy="108" r="2.4" fill-opacity="0.8"/>
+    <circle cx="888" cy="108" r="2.4" fill-opacity="0.8"/>
+    <circle cx="1080" cy="108" r="2.4" fill-opacity="0.8"/>
   </g>
 
   <!-- 根节点 -->
@@ -93,27 +93,27 @@
 
   <!-- 一级节点 -->
   <g font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="19" font-weight="600" fill="#f3d9a8" text-anchor="middle">
-    <rect x="140" y="164" width="190" height="44" rx="22" fill="#2a1511" stroke="#e8c37a" stroke-opacity="0.5" stroke-width="1.4"/>
-    <text x="235" y="193">服务端架构</text>
-    <rect x="510" y="164" width="180" height="44" rx="22" fill="#2a1511" stroke="#e8c37a" stroke-opacity="0.5" stroke-width="1.4"/>
-    <text x="600" y="193">RPG 玩法</text>
-    <rect x="891" y="164" width="180" height="44" rx="22" fill="#2a1511" stroke="#e8c37a" stroke-opacity="0.5" stroke-width="1.4"/>
-    <text x="981" y="193">视觉表现</text>
+    <rect x="124" y="164" width="190" height="44" rx="22" fill="#2a1511" stroke="#e8c37a" stroke-opacity="0.5" stroke-width="1.4"/>
+    <text x="219" y="193">服务端架构</text>
+    <rect x="511" y="164" width="180" height="44" rx="22" fill="#2a1511" stroke="#e8c37a" stroke-opacity="0.5" stroke-width="1.4"/>
+    <text x="601" y="193">RPG 玩法</text>
+    <rect x="894" y="164" width="180" height="44" rx="22" fill="#2a1511" stroke="#e8c37a" stroke-opacity="0.5" stroke-width="1.4"/>
+    <text x="984" y="193">视觉表现</text>
   </g>
 
   <!-- 二级节点 -->
-  <g font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="15" fill="#d9b48a" text-anchor="middle">
-    <rect x="65" y="70" width="150" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
-    <text x="140" y="95">Spigot / Paper</text>
-    <rect x="255" y="70" width="150" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
-    <text x="330" y="95">Java · Kotlin</text>
-    <rect x="430" y="70" width="150" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
-    <text x="505" y="95">属性 · 装备</text>
-    <rect x="620" y="70" width="150" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
-    <text x="695" y="95">任务 · 系统</text>
-    <rect x="815" y="70" width="150" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
-    <text x="890" y="95">技能动作</text>
-    <rect x="997" y="70" width="150" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
-    <text x="1072" y="95">特效渲染</text>
+  <g font-family="'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif" font-size="14" fill="#d9b48a" text-anchor="middle">
+    <rect x="39" y="70" width="166" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
+    <text x="122" y="95">Spigot / Paper</text>
+    <rect x="233" y="70" width="166" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
+    <text x="316" y="95">Octant · 核心框架库</text>
+    <rect x="423" y="70" width="166" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
+    <text x="506" y="95">Aetheris · 五维属性</text>
+    <rect x="613" y="70" width="166" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
+    <text x="696" y="95">Veyra · 本源之契</text>
+    <rect x="805" y="70" width="166" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
+    <text x="888" y="95">Gestalt · 动作特效</text>
+    <rect x="997" y="70" width="166" height="38" rx="19" fill="#1c0e0b" stroke="#e8c37a" stroke-opacity="0.26" stroke-width="1.2"/>
+    <text x="1080" y="95">Scoria · 异火</text>
   </g>
 </svg>
