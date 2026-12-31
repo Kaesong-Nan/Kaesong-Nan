@@ -61,14 +61,15 @@
 
 - 🧙 **Nan（Kaesong-Nan）** —— 2018 年加入 GitHub，一直在写 Minecraft 插件。
 - 🧩 **在构筑的世界** —— 以 Octant 核心框架库为底座，推进 Aetheris（五维属性）、Veyra（本源之契）、Scoria（异火）与 Gestalt（御形众影）的异世界服务端宇宙。
-- 🏯 **异世界工坊** —— [Atelier-Official](https://github.com/Atelier-Official) 组织主页已上线，项目矩阵与工坊信条同步于此。
+- 🏯 **异世界工坊** —— [工坊官网](https://atelier-official.github.io/)已上线，五域项目、社区入口与工坊信条都在这里；[组织主页](https://github.com/Atelier-Official)同步呈现。
 - 🎮 **游戏日常** —— LOL 手游、Steam（[city_okami](https://steamcommunity.com/id/city_okami)）、Nintendo Switch。
 - 💬 **信条** —— 好看的技能特效是 RPG 的灵魂，顺手的手感是战斗的尊严。
 
 ## ✉ 传讯水晶
 
 <p align="center">
-  <a href="mailto:cdpixel.1@gmail.com"><img src="https://img.shields.io/badge/Gmail-cdpixel.1-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://atelier-official.github.io/"><img src="https://img.shields.io/badge/Official_Site-atelier--official.github.io-C8A45C?style=flat-square&logo=githubpages&logoColor=white" alt="Official Site" /></a>
+  <a href="https://github.com/orgs/Atelier-Official/discussions"><img src="https://img.shields.io/badge/Discussions-Atelier--Official-C8A45C?style=flat-square&logo=github&logoColor=white" alt="Discussions" /></a>
   <a href="https://steamcommunity.com/id/city_okami"><img src="https://img.shields.io/badge/Steam-city__okami-171A21?style=flat-square&logo=steam&logoColor=white" alt="Steam" /></a>
   <a href="https://github.com/Kaesong-Nan"><img src="https://img.shields.io/github/followers/Kaesong-Nan?label=Follow&style=flat-square" alt="GitHub Followers" /></a>
   <img src="https://komarev.com/ghpvc/?username=Kaesong-Nan&color=8B0000" alt="Profile Views" />
