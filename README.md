@@ -61,6 +61,7 @@
 
 - 🧙 **Nan（Kaesong-Nan）** —— 2018 年加入 GitHub，一直在写 Minecraft 插件。
 - 🧩 **在构筑的世界** —— 以 Octant 核心框架库为底座，推进 Aetheris（五维属性）、Veyra（本源之契）、Scoria（异火）与 Gestalt（御形众影）的异世界服务端宇宙。
+- 🏯 **异世界工坊** —— [Atelier-Official](https://github.com/Atelier-Official) 组织主页已上线，项目矩阵与工坊信条同步于此。
 - 🎮 **游戏日常** —— LOL 手游、Steam（[city_okami](https://steamcommunity.com/id/city_okami)）、Nintendo Switch。
 - 💬 **信条** —— 好看的技能特效是 RPG 的灵魂，顺手的手感是战斗的尊严。
 
